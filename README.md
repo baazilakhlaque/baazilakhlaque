@@ -7,7 +7,7 @@
 I'm a **Computer Science student at the University of Rochester** passionate about **developing secure, reliable & accurate AI-powered full-stack applications** to solve real-world problems.
 I enjoy building reliable systems that scale and applying machine learning to user-facing challenges.
 
-- 🎯 **Interests:** Full-stack Engineering, AI Infrastructure, Agents
+- 🎯 **Interests:** Full-stack Engineering, AI Infrastructure, Distributed Systems, Agents
 - 💼 **Experience:** Qualcomm, Research, Teaching Assistant
 
 ---
